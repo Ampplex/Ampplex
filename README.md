@@ -1,7 +1,7 @@
-<!-- Header banner -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6f42c1&height=200&section=header&text=Ankesh%20Kumar&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Full%20Stack%20%26%20AI%2FML%20Developer&descAlignY=60&descSize=20" alt="Ankesh Kumar banner" />
+<h1>Ankesh Kumar</h1>
+<h3>Full Stack & AI/ML Developer</h3>
 
 <a href="https://github.com/ampplex"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0E75B6&center=true&vCenter=true&width=520&lines=Building+scalable+web+applications;Exploring+Generative+AI+%26+Machine+Learning;Turning+ideas+into+production-ready+software" alt="Typing SVG" /></a>
 
@@ -82,7 +82,7 @@ I'm a **Full Stack and AI/ML Developer** from India who enjoys building end-to-e
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ampplex&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=ampplex&hide_border=true&theme=tokyonight" alt="GitHub streak" />
 
 </div>
 
@@ -101,7 +101,5 @@ OPTIONAL: Add pinned projects here. Example:
 <div align="center">
 
 ⭐ *Thanks for stopping by! If you like my work, consider giving a star to my repositories.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6f42c1,100:0e75b6&height=100&section=footer" alt="footer" />
 
 </div>
